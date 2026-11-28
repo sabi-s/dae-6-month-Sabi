@@ -163,11 +163,9 @@ Full evidence with screenshots: [Task 1](./proof/HVMC_KeyVault_Task1_Report.pdf)
 
 ## 📚 Learn More
 
--   [Azure Key Vault documentation](https://learn.microsoft.com/azure/key-vault/)
--   [Provide access to Key Vault with Azure RBAC](https://learn.microsoft.com/azure/key-vault/general/rbac-guide)
--   [Azure Key Vault logging](https://learn.microsoft.com/azure/key-vault/general/logging)
--   [azure-keyvault-secrets for Python](https://learn.microsoft.com/python/api/overview/azure/keyvault-secrets-readme)
--   [HashiCorp Vault](https://developer.hashicorp.com/vault) — my next phase, see [HASHICORP_VAULT_NEXT_PHASE.md](./HASHICORP_VAULT_NEXT_PHASE.md)
+1.  Access to Key Vault with Azure RBAC
+2.  Azure Key Vault logging
+3.  [HashiCorp Vault](https://developer.hashicorp.com/vault) — my next phase, see [HASHICORP_VAULT_NEXT_PHASE.md](./HASHICORP_VAULT_NEXT_PHASE.md)
 
 ---
 

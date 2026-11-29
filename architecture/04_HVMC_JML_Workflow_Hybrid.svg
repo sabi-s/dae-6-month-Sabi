@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2200" height="1290" viewBox="0 0 2200 1290">
+<defs><marker id="ah-5B6573" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6573"/></marker><marker id="ahs-5B6573" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6573"/></marker><marker id="ah-2E7D4F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D4F"/></marker><marker id="ahs-2E7D4F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D4F"/></marker><marker id="ah-1E6BB8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E6BB8"/></marker><marker id="ahs-1E6BB8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E6BB8"/></marker><marker id="ah-6B4FBB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6B4FBB"/></marker><marker id="ahs-6B4FBB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6B4FBB"/></marker><marker id="ah-B7791F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B7791F"/></marker><marker id="ahs-B7791F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B7791F"/></marker><marker id="ah-1F3A5F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F3A5F"/></marker><marker id="ahs-1F3A5F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F3A5F"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="1100.0" y="58" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="34" fill="#1F3A5F" font-weight="bold" text-anchor="middle">AccessGuard Health — Joiner / Mover / Leaver Workflow (on-premises + cloud)</text>
+<text x="1100.0" y="96" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" fill="#5B6573" font-weight="normal" text-anchor="middle">One process, applied to both identity systems · real tickets from the project shown in each step</text>
+<rect x="30" y="125" width="2140" height="185" rx="10" fill="#FBFAFE" stroke="#6B4FBB" stroke-width="1.5"/>
+<rect x="30" y="125" width="210" height="185" rx="10" fill="white" stroke="#6B4FBB" stroke-width="1.5"/>
+<text x="135.0" y="211.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" fill="#4B3394" font-weight="bold" text-anchor="middle">Trigger &amp;</text>
+<text x="135.0" y="237.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" fill="#4B3394" font-weight="bold" text-anchor="middle">decision</text>
+<rect x="30" y="320" width="2140" height="200" rx="10" fill="#F7FCF9" stroke="#2E7D4F" stroke-width="1.5"/>
+<rect x="30" y="320" width="210" height="200" rx="10" fill="white" stroke="#2E7D4F" stroke-width="1.5"/>
+<text x="135.0" y="401.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" fill="#1E5E3A" font-weight="bold" text-anchor="middle">On-premises</text>
+<text x="135.0" y="427.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" fill="#1E5E3A" font-weight="bold" text-anchor="middle">Samba AD</text>
+<text x="135.0" y="453.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" fill="#1E5E3A" font-weight="bold" text-anchor="middle">(HVMC.LAN)</text>
+<rect x="30" y="535" width="2140" height="200" rx="10" fill="#F6FAFE" stroke="#1E6BB8" stroke-width="1.5"/>
+<rect x="30" y="535" width="210" height="200" rx="10" fill="white" stroke="#1E6BB8" stroke-width="1.5"/>
+<text x="135.0" y="629.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" fill="#124E8A" font-weight="bold" text-anchor="middle">Cloud</text>
+<text x="135.0" y="655.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" fill="#124E8A" font-weight="bold" text-anchor="middle">Microsoft Entra ID</text>
+<rect x="30" y="750" width="2140" height="105" rx="10" fill="#F6FAFE" stroke="#1E6BB8" stroke-width="1.5"/>
+<rect x="30" y="750" width="210" height="105" rx="10" fill="white" stroke="#1E6BB8" stroke-width="1.5"/>
+<text x="135.0" y="796.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" fill="#124E8A" font-weight="bold" text-anchor="middle">Cloud</text>
+<text x="135.0" y="822.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" fill="#124E8A" font-weight="bold" text-anchor="middle">Azure RBAC</text>
+<rect x="30" y="865" width="2140" height="105" rx="10" fill="#FFFCF5" stroke="#B7791F" stroke-width="1.5"/>
+<rect x="30" y="865" width="210" height="105" rx="10" fill="white" stroke="#B7791F" stroke-width="1.5"/>
+<text x="135.0" y="911.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" fill="#8A5A12" font-weight="bold" text-anchor="middle">Sign-in</text>
+<text x="135.0" y="937.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" fill="#8A5A12" font-weight="bold" text-anchor="middle">controls</text>
+<rect x="30" y="980" width="2140" height="225" rx="10" fill="#FBFAFE" stroke="#6B4FBB" stroke-width="1.5"/>
+<rect x="30" y="980" width="210" height="225" rx="10" fill="white" stroke="#6B4FBB" stroke-width="1.5"/>
+<text x="135.0" y="1086.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" fill="#4B3394" font-weight="bold" text-anchor="middle">Evidence &amp;</text>
+<text x="135.0" y="1112.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" fill="#4B3394" font-weight="bold" text-anchor="middle">review</text>
+<rect x="280" y="175" width="120" height="50" rx="25.0" fill="#1F3A5F" stroke="#1F3A5F" stroke-width="2"/>
+<text x="340.0" y="205.95" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" fill="white" font-weight="bold" text-anchor="middle">Start</text>
+<polyline points="400,200 438,200" fill="none" stroke="#6B4FBB" stroke-width="2.5" marker-end="url(#ah-6B4FBB)"/>
+<polygon points="462,150 820,150 798,250 440,250" fill="white" stroke="#6B4FBB" stroke-width="2"/>
+<text x="630.0" y="178" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#4B3394" font-weight="bold" text-anchor="middle">Identity event</text>
+<text x="630.0" y="200" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#222" font-weight="normal" text-anchor="middle">HR feed CSV row or manager request</text>
+<text x="630.0" y="220" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#222" font-weight="normal" text-anchor="middle">(hire · transfer · termination)</text>
+<polyline points="820,200 858,200" fill="none" stroke="#6B4FBB" stroke-width="2.5" marker-end="url(#ah-6B4FBB)"/>
+<rect x="860" y="150" width="380" height="100" rx="12" fill="white" stroke="#6B4FBB" stroke-width="2"/>
+<text x="1050.0" y="182" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="16" fill="#4B3394" font-weight="bold" text-anchor="middle">Look up role in RBAC matrix</text>
+<text x="1050.0" y="206" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#222" font-weight="normal" text-anchor="middle">department + job → SG-* groups</text>
+<text x="1050.0" y="226" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#222" font-weight="normal" text-anchor="middle">(rbac_matrix.json)</text>
+<polyline points="1240,200 1308,200" fill="none" stroke="#6B4FBB" stroke-width="2.5" marker-end="url(#ah-6B4FBB)"/>
+<polygon points="1400,145.0 1490.0,200 1400,255.0 1310.0,200" fill="#FFF7E6" stroke="#B7791F" stroke-width="2"/>
+<text x="1400" y="194.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="16" fill="#8A5A12" font-weight="bold" text-anchor="middle">Event</text>
+<text x="1400" y="216.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="16" fill="#8A5A12" font-weight="bold" text-anchor="middle">type?</text>
+<rect x="1550" y="140" width="600" height="125" rx="12" fill="white" stroke="#6B4FBB" stroke-width="2"/>
+<text x="1568" y="172" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="16" fill="#4B3394" font-weight="bold" text-anchor="start">Automation (cloud)</text>
+<text x="1568" y="196" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#222" font-weight="normal" text-anchor="start">Invoke-HvmcLifecycle.ps1 reads the HR feed (JML-204 – 206)</text>
+<text x="1568" y="216" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#222" font-weight="normal" text-anchor="start">Builds the plan from the RBAC matrix · dry run by default</text>
+<text x="1568" y="236" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#222" font-weight="normal" text-anchor="start">Changes only with -Apply · events already done are skipped</text>
+<polyline points="1400,255 1400,288 580.0,288 580.0,331" fill="none" stroke="#B7791F" stroke-width="2.5" marker-end="url(#ah-B7791F)"/>
+<rect x="510.0" y="273" width="140" height="30" rx="15.0" fill="#FFF7E6" stroke="#B7791F" stroke-width="2"/>
+<text x="580.0" y="292.9" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#8A5A12" font-weight="bold" text-anchor="middle">JOINER</text>
+<polyline points="1400,255 1400,288 1215.0,288 1215.0,331" fill="none" stroke="#B7791F" stroke-width="2.5" marker-end="url(#ah-B7791F)"/>
+<rect x="1145.0" y="273" width="140" height="30" rx="15.0" fill="#FFF7E6" stroke="#B7791F" stroke-width="2"/>
+<text x="1215.0" y="292.9" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#8A5A12" font-weight="bold" text-anchor="middle">MOVER</text>
+<polyline points="1400,255 1400,288 1850.0,288 1850.0,331" fill="none" stroke="#B7791F" stroke-width="2.5" marker-end="url(#ah-B7791F)"/>
+<rect x="1780.0" y="273" width="140" height="30" rx="15.0" fill="#FFF7E6" stroke="#B7791F" stroke-width="2"/>
+<text x="1850.0" y="292.9" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#8A5A12" font-weight="bold" text-anchor="middle">LEAVER</text>
+<rect x="280" y="335" width="600" height="170" rx="12" fill="#EEF7F1" stroke="#2E7D4F" stroke-width="2"/>
+<text x="298" y="367" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" fill="#1E5E3A" font-weight="bold" text-anchor="start">IAM-0001 · Emma Walsh, Nurse</text>
+<text x="298" y="392" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Confirm account does not exist</text>
+<text x="298" y="413" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">samba-tool user create → OU=Nursing</text>
+<text x="298" y="434" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Add to SG-Nursing-EHR-RW (7 → 8 members)</text>
+<text x="298" y="455" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1E5E3A" font-weight="bold" text-anchor="start">Test: EHR allowed · Payroll refused</text>
+<rect x="915" y="335" width="600" height="170" rx="12" fill="#EEF7F1" stroke="#2E7D4F" stroke-width="2"/>
+<text x="933" y="367" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" fill="#1E5E3A" font-weight="bold" text-anchor="start">IAM-0002 · Noah Fischer, Nursing → Pharmacy</text>
+<text x="933" y="392" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Remove SG-Nursing-EHR-RW FIRST</text>
+<text x="933" y="413" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Add SG-Pharmacy-PharmacySystem-RW</text>
+<text x="933" y="434" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Move to OU=Pharmacy</text>
+<text x="933" y="455" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1E5E3A" font-weight="bold" text-anchor="start">Test: EHR write refused, read allowed;</text>
+<text x="933" y="476" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1E5E3A" font-weight="bold" text-anchor="start">PharmacySystem write allowed</text>
+<rect x="1550" y="335" width="600" height="170" rx="12" fill="#EEF7F1" stroke="#2E7D4F" stroke-width="2"/>
+<text x="1568" y="367" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" fill="#1E5E3A" font-weight="bold" text-anchor="start">IAM-0003 · Carlos Diaz, contractor</text>
+<text x="1568" y="392" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Disable FIRST (userAccountControl 512 → 514)</text>
+<text x="1568" y="413" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Then remove SG-Contractors-VPN-Read</text>
+<text x="1568" y="434" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Keep account in OU=Contractors for audit</text>
+<text x="1568" y="455" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1E5E3A" font-weight="bold" text-anchor="start">Test: sign-in refused</text>
+<text x="1568" y="476" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1E5E3A" font-weight="bold" text-anchor="start">(NT_STATUS_ACCOUNT_DISABLED)</text>
+<polyline points="580.0,505 580.0,546" fill="none" stroke="#5B6573" stroke-width="2.5" marker-end="url(#ah-5B6573)"/>
+<rect x="280" y="550" width="600" height="170" rx="12" fill="#EEF5FC" stroke="#1E6BB8" stroke-width="2"/>
+<text x="298" y="582" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" fill="#124E8A" font-weight="bold" text-anchor="start">HVMC-JML-201 · Olivia Bennett, Registered Nurse</text>
+<text x="298" y="607" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Create user: random password,</text>
+<text x="298" y="628" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">  change forced at first sign-in</text>
+<text x="298" y="649" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Set manager · add department SG-* groups</text>
+<text x="298" y="670" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">App roles synced from groups (Step 3 tool)</text>
+<text x="298" y="691" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#5B6573" font-weight="normal" text-anchor="start" font-style="italic">Different joiner from IAM-0001</text>
+<polyline points="580.0,720 580.0,761" fill="none" stroke="#5B6573" stroke-width="2.5" marker-end="url(#ah-5B6573)"/>
+<polyline points="1215.0,505 1215.0,546" fill="none" stroke="#5B6573" stroke-width="2.5" marker-end="url(#ah-5B6573)"/>
+<rect x="915" y="550" width="600" height="170" rx="12" fill="#EEF5FC" stroke="#1E6BB8" stroke-width="2"/>
+<text x="933" y="582" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" fill="#124E8A" font-weight="bold" text-anchor="start">HVMC-JML-202 · Noah Fischer → Pharmacy Tech</text>
+<text x="933" y="607" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Update department, title and manager</text>
+<text x="933" y="628" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Remove old role's groups FIRST,</text>
+<text x="933" y="649" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">  then add the new role's groups</text>
+<text x="933" y="670" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">(no moment with both roles' access)</text>
+<text x="933" y="691" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#5B6573" font-weight="normal" text-anchor="start" font-style="italic">Same transfer as IAM-0002</text>
+<polyline points="1215.0,720 1215.0,761" fill="none" stroke="#5B6573" stroke-width="2.5" marker-end="url(#ah-5B6573)"/>
+<polyline points="1850.0,505 1850.0,546" fill="none" stroke="#5B6573" stroke-width="2.5" marker-end="url(#ah-5B6573)"/>
+<rect x="1550" y="550" width="600" height="170" rx="12" fill="#EEF5FC" stroke="#1E6BB8" stroke-width="2"/>
+<text x="1568" y="582" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" fill="#124E8A" font-weight="bold" text-anchor="start">HVMC-JML-203 · Carlos Diaz, contractor</text>
+<text x="1568" y="607" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Record leave date</text>
+<text x="1568" y="628" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Disable sign-in · revoke sessions</text>
+<text x="1568" y="649" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Remove all SG-* groups</text>
+<text x="1568" y="670" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">(admin-role accounts are never touched)</text>
+<text x="1568" y="691" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#5B6573" font-weight="normal" text-anchor="start" font-style="italic">Same leaver as IAM-0003</text>
+<polyline points="1850.0,720 1850.0,761" fill="none" stroke="#5B6573" stroke-width="2.5" marker-end="url(#ah-5B6573)"/>
+<rect x="280" y="765" width="1870" height="75" rx="12" fill="#EEF5FC" stroke="#1E6BB8" stroke-width="2"/>
+<text x="300" y="795" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" fill="#124E8A" font-weight="bold" text-anchor="start">Staff access to Azure resources is granted to Entra groups, not individuals</text>
+<text x="300" y="824" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">e.g. SG-IT-KeyVault-Admin → Key Vault Administrator · SG-Security-KeyVault-Read → Key Vault Reader — so the group changes above carry through to Azure automatically</text>
+<polyline points="580.0,840 580.0,876" fill="none" stroke="#5B6573" stroke-width="2.5" marker-end="url(#ah-5B6573)"/>
+<polyline points="1215.0,840 1215.0,876" fill="none" stroke="#5B6573" stroke-width="2.5" marker-end="url(#ah-5B6573)"/>
+<polyline points="1850.0,840 1850.0,876" fill="none" stroke="#5B6573" stroke-width="2.5" marker-end="url(#ah-5B6573)"/>
+<rect x="280" y="880" width="1870" height="75" rx="12" fill="#FFF7E6" stroke="#B7791F" stroke-width="2"/>
+<text x="300" y="910" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" fill="#8A5A12" font-weight="bold" text-anchor="start">MFA + Conditional Access at every sign-in (cloud)</text>
+<text x="300" y="939" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Designed: 13 policies · deployed: 2 (CA001 block legacy auth, CA002 phishing-resistant MFA for admins) — both report-only as of 28 Nov 2026 · on-premises: password policy + lockout after 5 attempts</text>
+<polyline points="580.0,955 580.0,995" fill="none" stroke="#5B6573" stroke-width="2.5"/>
+<polyline points="1215.0,955 1215.0,995" fill="none" stroke="#5B6573" stroke-width="2.5"/>
+<polyline points="1850.0,955 1850.0,995" fill="none" stroke="#5B6573" stroke-width="2.5"/>
+<polyline points="580.0,995 1850.0,995" fill="none" stroke="#5B6573" stroke-width="2.5"/>
+<polyline points="580.0,995 580.0,1016" fill="none" stroke="#5B6573" stroke-width="2.5" marker-end="url(#ah-5B6573)"/>
+<rect x="280" y="1020" width="420" height="140" rx="12" fill="white" stroke="#6B4FBB" stroke-width="2"/>
+<text x="298" y="1052" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" fill="#4B3394" font-weight="bold" text-anchor="start">Close the ticket</text>
+<text x="298" y="1077" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Before / after evidence attached</text>
+<text x="298" y="1098" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">User Access Matrix v2 updated</text>
+<text x="298" y="1119" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">(32 / 32 accounts match)</text>
+<polyline points="700,1090 738,1090" fill="none" stroke="#6B4FBB" stroke-width="2.5" marker-end="url(#ah-6B4FBB)"/>
+<rect x="740" y="1020" width="500" height="140" rx="12" fill="white" stroke="#6B4FBB" stroke-width="2"/>
+<text x="758" y="1052" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" fill="#4B3394" font-weight="bold" text-anchor="start">Daily leaver check (cloud)</text>
+<text x="758" y="1077" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Invoke-HvmcLeaverCheck.ps1</text>
+<text x="758" y="1098" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Leave date passed → disable, revoke, remove groups</text>
+<text x="758" y="1119" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Disabled but still in groups → remove groups</text>
+<text x="758" y="1140" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Contractor with no end date → warning</text>
+<polyline points="1240,1090 1268,1090" fill="none" stroke="#6B4FBB" stroke-width="2.5" marker-end="url(#ah-6B4FBB)"/>
+<polygon points="1370,1025.0 1470.0,1090 1370,1155.0 1270.0,1090" fill="#FFF7E6" stroke="#B7791F" stroke-width="2"/>
+<text x="1370" y="1074.25" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#8A5A12" font-weight="bold" text-anchor="middle">Quarterly</text>
+<text x="1370" y="1095.25" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#8A5A12" font-weight="bold" text-anchor="middle">access review</text>
+<text x="1370" y="1116.25" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#8A5A12" font-weight="bold" text-anchor="middle">due?</text>
+<polyline points="1470,1090 1498,1090" fill="none" stroke="#B7791F" stroke-width="2.5" marker-end="url(#ah-B7791F)"/>
+<text x="1484" y="1078" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="white" stroke="white" stroke-width="5" font-weight="bold" text-anchor="middle">Yes</text>
+<text x="1484" y="1078" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#8A5A12" font-weight="bold" text-anchor="middle">Yes</text>
+<rect x="1500" y="1020" width="400" height="140" rx="12" fill="white" stroke="#6B4FBB" stroke-width="2"/>
+<text x="1518" y="1052" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" fill="#4B3394" font-weight="bold" text-anchor="start">Run access review</text>
+<text x="1518" y="1077" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">HVMC-AR-2026-Q4 → removals</text>
+<text x="1518" y="1098" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">R2 re-review: 0 new findings</text>
+<text x="1518" y="1119" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Remediate exceptions</text>
+<polyline points="1900,1090 1948,1090" fill="none" stroke="#6B4FBB" stroke-width="2.5" marker-end="url(#ah-6B4FBB)"/>
+<rect x="1950" y="1065" width="120" height="50" rx="25.0" fill="#1F3A5F" stroke="#1F3A5F" stroke-width="2"/>
+<text x="2010.0" y="1095.95" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" fill="white" font-weight="bold" text-anchor="middle">End</text>
+<polyline points="1370,1155 1370,1185 2010,1185 2010,1119" fill="none" stroke="#B7791F" stroke-width="2.5" marker-end="url(#ah-B7791F)"/>
+<text x="1400" y="1178" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="white" stroke="white" stroke-width="5" font-weight="bold" text-anchor="middle">No</text>
+<text x="1400" y="1178" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#8A5A12" font-weight="bold" text-anchor="middle">No</text>
+<text x="30" y="1250" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#5B6573" font-weight="normal" text-anchor="start" font-style="italic">Rules applied on both sides: dry run / before-state first · mover: remove old access before adding new · leaver: disable before removing groups, never delete (audit) · access only through SG-* groups.</text>
+<text x="30" y="1274" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#5B6573" font-weight="normal" text-anchor="start" font-style="italic">Sources: semester_3 Week 7–8 tickets (Samba), Entra steps 04 / 05 / 05b / 06 / 08b, read-only Azure and Graph checks on 28 Nov 2026. The two systems are not synchronised; matching tickets keep them aligned.</text>
+</svg>

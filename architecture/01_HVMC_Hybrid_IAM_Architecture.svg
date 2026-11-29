@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1215" viewBox="0 0 2000 1215">
+<defs><marker id="ah-5B6573" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6573"/></marker><marker id="ahs-5B6573" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6573"/></marker><marker id="ah-2E7D4F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D4F"/></marker><marker id="ahs-2E7D4F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D4F"/></marker><marker id="ah-1E6BB8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E6BB8"/></marker><marker id="ahs-1E6BB8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E6BB8"/></marker><marker id="ah-6B4FBB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6B4FBB"/></marker><marker id="ahs-6B4FBB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6B4FBB"/></marker><marker id="ah-B7791F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B7791F"/></marker><marker id="ahs-B7791F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B7791F"/></marker><marker id="ah-1F3A5F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F3A5F"/></marker><marker id="ahs-1F3A5F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F3A5F"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="1000" y="58" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="34" fill="#1F3A5F" font-weight="bold" text-anchor="middle">AccessGuard Health — Hybrid IAM Architecture (as-built)</text>
+<text x="1000" y="96" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" fill="#5B6573" font-weight="normal" text-anchor="middle">Two separate identity systems — on-premises Samba AD and Microsoft Entra ID — run by one IAM process · no directory sync</text>
+<polygon points="802,130 1220,130 1198,208 780,208" fill="#F3EFFC" stroke="#6B4FBB" stroke-width="2"/>
+<text x="1000.0" y="158" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#4B3394" font-weight="bold" text-anchor="middle">HR / managers</text>
+<text x="1000.0" y="180" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#222" font-weight="normal" text-anchor="middle">HR feed (CSV) · access requests</text>
+<polyline points="1000,208 1000,246" fill="none" stroke="#6B4FBB" stroke-width="2.5" marker-end="url(#ah-6B4FBB)"/>
+<rect x="600" y="248" width="800" height="125" rx="12" fill="#F3EFFC" stroke="#6B4FBB" stroke-width="2"/>
+<text x="1000.0" y="280" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" fill="#4B3394" font-weight="bold" text-anchor="middle">IAM analyst / IT admin</text>
+<text x="1000.0" y="306" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="middle">Tickets IAM-0001 – 0004 · changes HVMC-JML-201 – 206 · RBAC matrix (rbac_matrix.json)</text>
+<text x="1000.0" y="327" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="middle">User Access Matrix v2 · quarterly access reviews (HVMC-AR-2026-Q4)</text>
+<text x="1000.0" y="348" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="middle">Every change: dry run / before-state → apply → after-test → evidence</text>
+<rect x="40" y="470" width="860" height="615" rx="16" fill="#FAFDFB" stroke="#2E7D4F" stroke-width="2.5" stroke-dasharray="10 6"/>
+<text x="64" y="508" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="22" fill="#1E5E3A" font-weight="bold" text-anchor="start">On-premises lab · domain HVMC.LAN</text>
+<text x="64" y="536" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#5B6573" font-weight="normal" text-anchor="start">MacBook Air host · VirtualBox VMs · host-only network 192.168.56.0/24</text>
+<rect x="70" y="560" width="500" height="290" rx="12" fill="#EEF7F1" stroke="#2E7D4F" stroke-width="2"/>
+<text x="88" y="592" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" fill="#1E5E3A" font-weight="bold" text-anchor="start">hvmc-dc01 · 192.168.56.10</text>
+<text x="88" y="618" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#5B6573" font-weight="normal" text-anchor="start">Samba 4.19 AD DC · Ubuntu Server 24.04.5</text>
+<text x="88" y="639" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start"></text>
+<text x="88" y="660" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1E5E3A" font-weight="bold" text-anchor="start">Services</text>
+<text x="88" y="681" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">DNS · Kerberos KDC · LDAP · SMB</text>
+<text x="88" y="702" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1E5E3A" font-weight="bold" text-anchor="start">Directory</text>
+<text x="88" y="723" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">OU=Users → department OUs (incl. Contractors)</text>
+<text x="88" y="744" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">33 accounts (Week 5 roster) · 10 SG-* groups</text>
+<text x="88" y="765" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1E5E3A" font-weight="bold" text-anchor="start">Policy &amp; host security</text>
+<text x="88" y="786" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Passwords 12+ chars · 90-day max · lockout after 5</text>
+<text x="88" y="807" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">UFW default deny · fail2ban (sshd jail)</text>
+<rect x="600" y="560" width="270" height="290" rx="12" fill="#EEF7F1" stroke="#2E7D4F" stroke-width="2"/>
+<text x="618" y="592" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" fill="#1E5E3A" font-weight="bold" text-anchor="start">SMB file shares</text>
+<text x="618" y="618" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">EHR</text>
+<text x="618" y="639" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Payroll</text>
+<text x="618" y="660" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">PharmacySystem</text>
+<text x="618" y="681" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">VPN · ITAdmin</text>
+<text x="618" y="702" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start"></text>
+<text x="618" y="723" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#5B6573" font-weight="normal" text-anchor="start">Access only through</text>
+<text x="618" y="744" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#5B6573" font-weight="normal" text-anchor="start">SG-* group membership</text>
+<text x="618" y="765" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#5B6573" font-weight="normal" text-anchor="start">e.g. SG-Nursing-EHR-RW</text>
+<rect x="70" y="925" width="500" height="125" rx="12" fill="#EEF7F1" stroke="#2E7D4F" stroke-width="2"/>
+<text x="88" y="957" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" fill="#1E5E3A" font-weight="bold" text-anchor="start">hvmc-client01</text>
+<text x="88" y="983" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Ubuntu Server 24.04.5 · domain member</text>
+<text x="88" y="1004" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Tests with smbclient as HVMC\&lt;user&gt;</text>
+<polyline points="320,925 320,854" fill="none" stroke="#2E7D4F" stroke-width="2.5" marker-end="url(#ah-2E7D4F)"/>
+<text x="390" y="896" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="white" stroke="white" stroke-width="5" font-weight="bold" text-anchor="middle">Kerberos · LDAP</text>
+<text x="390" y="896" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#1E5E3A" font-weight="bold" text-anchor="middle">Kerberos · LDAP</text>
+<polyline points="570,985 735,985 735,854" fill="none" stroke="#2E7D4F" stroke-width="2.5" marker-end="url(#ah-2E7D4F)"/>
+<text x="735" y="1015" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="white" stroke="white" stroke-width="5" font-weight="bold" text-anchor="middle">SMB (share ACLs)</text>
+<text x="735" y="1015" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#1E5E3A" font-weight="bold" text-anchor="middle">SMB (share ACLs)</text>
+<rect x="1100" y="470" width="860" height="615" rx="16" fill="#FAFCFF" stroke="#1E6BB8" stroke-width="2.5" stroke-dasharray="10 6"/>
+<text x="1124" y="508" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="22" fill="#124E8A" font-weight="bold" text-anchor="start">Microsoft cloud</text>
+<text x="1124" y="536" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#5B6573" font-weight="normal" text-anchor="start">Tenant: Default Directory (*.onmicrosoft.com) · Azure subscription 1 · East US</text>
+<rect x="1130" y="560" width="800" height="200" rx="12" fill="#EEF5FC" stroke="#1E6BB8" stroke-width="2"/>
+<text x="1148" y="592" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" fill="#124E8A" font-weight="bold" text-anchor="start">Microsoft Entra ID (identity plane)</text>
+<text x="1148" y="626" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">39 users · 2 break-glass accounts</text>
+<text x="1148" y="647" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">SG-&lt;Dept&gt;-&lt;App&gt;-&lt;Access&gt; role groups</text>
+<text x="1148" y="668" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">10 enterprise apps · app roles from groups</text>
+<text x="1148" y="689" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Help-desk admin (least privilege)</text>
+<text x="1148" y="710" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Workload identity: HVMC Lab Results Sync</text>
+<text x="1148" y="731" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#5B6573" font-weight="normal" text-anchor="start">  (certificate credential)</text>
+<text x="1545" y="626" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Conditional Access: 13 designed,</text>
+<text x="1545" y="647" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">  2 deployed — report-only</text>
+<text x="1545" y="668" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Entra ID P2 trial · ends 17 Dec 2026</text>
+<text x="1545" y="689" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Access reviews: Q4 + R2 (0 new findings)</text>
+<text x="1545" y="710" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Lifecycle automation from HR feed</text>
+<text x="1545" y="731" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#5B6573" font-weight="normal" text-anchor="start">  + daily leaver check (Step 8b)</text>
+<rect x="1130" y="820" width="800" height="230" rx="12" fill="#EEF5FC" stroke="#1E6BB8" stroke-width="2"/>
+<text x="1148" y="852" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" fill="#124E8A" font-weight="bold" text-anchor="start">Azure subscription (resource plane) — staff access via Azure RBAC on groups</text>
+<text x="1148" y="886" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="bold" text-anchor="start">HVMC-CloudSecurity-RG</text>
+<text x="1148" y="907" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">HVMC-Prod-VNet · Web / App / Data NSGs</text>
+<text x="1148" y="928" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">hvmcehrstorage (ePHI) · hvmcseclogsc36407</text>
+<text x="1148" y="949" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="bold" text-anchor="start">HVMC-KeyVault-RG</text>
+<text x="1148" y="970" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">hvmc-accessguard-kv (RBAC, audit logs)</text>
+<text x="1545" y="886" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="bold" text-anchor="start">Monitoring &amp; governance</text>
+<text x="1545" y="907" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">HVMC-SecOps-LAW · Microsoft Sentinel</text>
+<text x="1545" y="928" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Defender for Cloud (free) · 9 alert rules</text>
+<text x="1545" y="949" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Azure Policy: Guardrails · HIPAA ·</text>
+<text x="1545" y="970" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">  Mandatory-Tags · $10/month budget</text>
+<polyline points="1530,760 1530,816" fill="none" stroke="#1E6BB8" stroke-width="2.5" marker-end="url(#ah-1E6BB8)"/>
+<text x="1665" y="794" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="white" stroke="white" stroke-width="5" font-weight="bold" text-anchor="middle">access token → Azure RBAC</text>
+<text x="1665" y="794" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#124E8A" font-weight="bold" text-anchor="middle">access token → Azure RBAC</text>
+<polyline points="600,310 470,310 470,466" fill="none" stroke="#6B4FBB" stroke-width="2.5" marker-end="url(#ah-6B4FBB)"/>
+<text x="470" y="430" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="white" stroke="white" stroke-width="5" font-weight="bold" text-anchor="middle">samba-tool over SSH</text>
+<text x="470" y="430" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#4B3394" font-weight="bold" text-anchor="middle">samba-tool over SSH</text>
+<polyline points="1400,310 1530,310 1530,466" fill="none" stroke="#6B4FBB" stroke-width="2.5" marker-end="url(#ah-6B4FBB)"/>
+<text x="1530" y="430" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="white" stroke="white" stroke-width="5" font-weight="bold" text-anchor="middle">Graph API · PowerShell · portal</text>
+<text x="1530" y="430" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#4B3394" font-weight="bold" text-anchor="middle">Graph API · PowerShell · portal</text>
+<polyline points="900,735 1100,735" fill="none" stroke="#B7791F" stroke-width="2.5" stroke-dasharray="8 6"/>
+<rect x="912" y="600" width="176" height="270" rx="12" fill="#FFF7E6" stroke="#B7791F" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="1000" y="634" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" fill="#8A5A12" font-weight="bold" text-anchor="middle">NO SYNC</text>
+<text x="1000" y="656" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#222" font-weight="normal" text-anchor="middle">Same people are</text>
+<text x="1000" y="678" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#222" font-weight="normal" text-anchor="middle">set up separately</text>
+<text x="1000" y="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#222" font-weight="normal" text-anchor="middle">in each system by</text>
+<text x="1000" y="722" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#222" font-weight="normal" text-anchor="middle">the same JML process</text>
+<text x="1000" y="744" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#222" font-weight="normal" text-anchor="middle"></text>
+<text x="1000" y="766" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#8A5A12" font-weight="bold" text-anchor="middle">IAM-0002 ↔ JML-202</text>
+<text x="1000" y="788" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#8A5A12" font-weight="bold" text-anchor="middle">IAM-0003 ↔ JML-203</text>
+<rect x="40" y="1100" width="1920" height="90" rx="10" fill="#FBFCFD" stroke="#C9D1DB" stroke-width="1.2"/>
+<rect x="70" y="1122" width="34" height="22" rx="5" fill="#EEF7F1" stroke="#2E7D4F" stroke-width="2"/>
+<text x="116" y="1139" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#333" font-weight="normal" text-anchor="start">On-premises (Samba AD)</text>
+<rect x="500" y="1122" width="34" height="22" rx="5" fill="#EEF5FC" stroke="#1E6BB8" stroke-width="2"/>
+<text x="546" y="1139" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#333" font-weight="normal" text-anchor="start">Microsoft cloud (Entra ID / Azure)</text>
+<rect x="930" y="1122" width="34" height="22" rx="5" fill="#F3EFFC" stroke="#6B4FBB" stroke-width="2"/>
+<text x="976" y="1139" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#333" font-weight="normal" text-anchor="start">IAM process &amp; governance</text>
+<rect x="1360" y="1122" width="34" height="22" rx="5" fill="#FFF7E6" stroke="#B7791F" stroke-width="2"/>
+<text x="1406" y="1139" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#333" font-weight="normal" text-anchor="start">Manual alignment — no technical link</text>
+<text x="70" y="1172" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#5B6573" font-weight="normal" text-anchor="start" font-style="italic">As-built 28 Nov 2026 (read-only Azure / Graph checks + repo evidence). Load balancer, NAT gateway and Bastion were removed (31 Oct / 5 Nov) and are not shown.</text>
+</svg>

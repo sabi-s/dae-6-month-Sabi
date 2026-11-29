@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1085" viewBox="0 0 2000 1085">
+<defs><marker id="ah-5B6573" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6573"/></marker><marker id="ahs-5B6573" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6573"/></marker><marker id="ah-2E7D4F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D4F"/></marker><marker id="ahs-2E7D4F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D4F"/></marker><marker id="ah-1E6BB8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E6BB8"/></marker><marker id="ahs-1E6BB8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E6BB8"/></marker><marker id="ah-6B4FBB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6B4FBB"/></marker><marker id="ahs-6B4FBB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6B4FBB"/></marker><marker id="ah-B7791F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B7791F"/></marker><marker id="ahs-B7791F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B7791F"/></marker><marker id="ah-B83B3B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B83B3B"/></marker><marker id="ahs-B83B3B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B83B3B"/></marker><marker id="ah-1F3A5F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F3A5F"/></marker><marker id="ahs-1F3A5F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F3A5F"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="1000" y="56" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="33" fill="#1F3A5F" font-weight="bold" text-anchor="middle">AccessGuard Health — Sign-In Flows Compared</text>
+<text x="1000" y="94" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" fill="#5B6573" font-weight="normal" text-anchor="middle">On-premises Kerberos logon (Samba AD) vs cloud sign-in (Microsoft Entra ID) — both prove identity, then issue a time-limited token</text>
+<text x="560" y="166" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="22" fill="#1E5E3A" font-weight="bold" text-anchor="middle">On-premises — Kerberos</text>
+<text x="560" y="188" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#5B6573" font-weight="normal" text-anchor="middle">hvmc-client01 → Samba KDC on hvmc-dc01</text>
+<rect x="250.0" y="206" width="620" height="62" rx="12" fill="#EEF7F1" stroke="#2E7D4F" stroke-width="2"/>
+<text x="266.0" y="232" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1E5E3A" font-weight="bold" text-anchor="start">1. kinit on hvmc-client01</text>
+<text x="266.0" y="254" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#222" font-weight="normal" text-anchor="start">user requests a ticket-granting ticket (TGT)</text>
+<polyline points="560,268 560,284" fill="none" stroke="#2E7D4F" stroke-width="2.5" marker-end="url(#ah-2E7D4F)"/>
+<rect x="250.0" y="284" width="620" height="62" rx="12" fill="#EEF7F1" stroke="#2E7D4F" stroke-width="2"/>
+<text x="266.0" y="310" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1E5E3A" font-weight="bold" text-anchor="start">2. AS-REQ → KDC</text>
+<text x="266.0" y="332" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#222" font-weight="normal" text-anchor="start">no pre-authentication data yet</text>
+<polyline points="560,346 560,362" fill="none" stroke="#2E7D4F" stroke-width="2.5" marker-end="url(#ah-2E7D4F)"/>
+<rect x="250.0" y="362" width="620" height="62" rx="12" fill="#EEF7F1" stroke="#2E7D4F" stroke-width="2"/>
+<text x="266.0" y="388" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1E5E3A" font-weight="bold" text-anchor="start">3. KRB-ERROR ← KDC</text>
+<text x="266.0" y="410" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#222" font-weight="normal" text-anchor="start">pre-authentication required (captured)</text>
+<polyline points="560,424 560,440" fill="none" stroke="#2E7D4F" stroke-width="2.5" marker-end="url(#ah-2E7D4F)"/>
+<rect x="250.0" y="440" width="620" height="62" rx="12" fill="#EEF7F1" stroke="#2E7D4F" stroke-width="2"/>
+<text x="266.0" y="466" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1E5E3A" font-weight="bold" text-anchor="start">4. AS-REQ (with pre-auth) → KDC</text>
+<text x="266.0" y="488" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#222" font-weight="normal" text-anchor="start">encrypted timestamp proves the password</text>
+<polyline points="560,502 560,518" fill="none" stroke="#2E7D4F" stroke-width="2.5" marker-end="url(#ah-2E7D4F)"/>
+<rect x="250.0" y="518" width="620" height="62" rx="12" fill="#EEF7F1" stroke="#2E7D4F" stroke-width="2"/>
+<text x="266.0" y="544" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1E5E3A" font-weight="bold" text-anchor="start">5. AS-REP ← KDC</text>
+<text x="266.0" y="566" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#222" font-weight="normal" text-anchor="start">TGT issued (krbtgt), time-limited</text>
+<polyline points="560,580 560,596" fill="none" stroke="#2E7D4F" stroke-width="2.5" marker-end="url(#ah-2E7D4F)"/>
+<rect x="250.0" y="596" width="620" height="62" rx="12" fill="#EEF7F1" stroke="#2E7D4F" stroke-width="2"/>
+<text x="266.0" y="622" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1E5E3A" font-weight="bold" text-anchor="start">6. TGS-REQ → KDC</text>
+<text x="266.0" y="644" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#222" font-weight="normal" text-anchor="start">request a service ticket for SMB (cifs)</text>
+<polyline points="560,658 560,674" fill="none" stroke="#2E7D4F" stroke-width="2.5" marker-end="url(#ah-2E7D4F)"/>
+<rect x="250.0" y="674" width="620" height="62" rx="12" fill="#EEF7F1" stroke="#2E7D4F" stroke-width="2"/>
+<text x="266.0" y="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1E5E3A" font-weight="bold" text-anchor="start">7. Service ticket ← KDC</text>
+<text x="266.0" y="722" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#222" font-weight="normal" text-anchor="start">presented to hvmc-dc01 SMB share</text>
+<polyline points="560,736 560,752" fill="none" stroke="#2E7D4F" stroke-width="2.5" marker-end="url(#ah-2E7D4F)"/>
+<rect x="250.0" y="752" width="620" height="62" rx="12" fill="#EEF7F1" stroke="#2E7D4F" stroke-width="2"/>
+<text x="266.0" y="778" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#1E5E3A" font-weight="bold" text-anchor="start">8. Access EHR share</text>
+<text x="266.0" y="800" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#222" font-weight="normal" text-anchor="start">share ACL + SG-* group checked</text>
+<text x="1440" y="166" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="22" fill="#124E8A" font-weight="bold" text-anchor="middle">Cloud — Microsoft Entra ID</text>
+<text x="1440" y="188" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#5B6573" font-weight="normal" text-anchor="middle">user → enterprise app → Entra tenant</text>
+<rect x="1130.0" y="206" width="620" height="62" rx="12" fill="#EEF5FC" stroke="#1E6BB8" stroke-width="2"/>
+<text x="1146.0" y="232" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#124E8A" font-weight="bold" text-anchor="start">1. Open enterprise app (SP)</text>
+<text x="1146.0" y="254" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#222" font-weight="normal" text-anchor="start">e.g. a hospital clinical application</text>
+<polyline points="1440,268 1440,284" fill="none" stroke="#1E6BB8" stroke-width="2.5" marker-end="url(#ah-1E6BB8)"/>
+<rect x="1130.0" y="284" width="620" height="62" rx="12" fill="#EEF5FC" stroke="#1E6BB8" stroke-width="2"/>
+<text x="1146.0" y="310" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#124E8A" font-weight="bold" text-anchor="start">2. Redirect to Entra ID (IdP)</text>
+<text x="1146.0" y="332" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#222" font-weight="normal" text-anchor="start">SAML / OIDC authentication request</text>
+<polyline points="1440,346 1440,362" fill="none" stroke="#1E6BB8" stroke-width="2.5" marker-end="url(#ah-1E6BB8)"/>
+<rect x="1130.0" y="362" width="620" height="62" rx="12" fill="#EEF5FC" stroke="#1E6BB8" stroke-width="2"/>
+<text x="1146.0" y="388" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#124E8A" font-weight="bold" text-anchor="start">3. Password authentication</text>
+<text x="1146.0" y="410" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#222" font-weight="normal" text-anchor="start">cloud account credential</text>
+<polyline points="1440,424 1440,440" fill="none" stroke="#1E6BB8" stroke-width="2.5" marker-end="url(#ah-1E6BB8)"/>
+<rect x="1130.0" y="440" width="620" height="62" rx="12" fill="#EEF5FC" stroke="#1E6BB8" stroke-width="2"/>
+<text x="1146.0" y="466" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#124E8A" font-weight="bold" text-anchor="start">4. MFA challenge</text>
+<text x="1146.0" y="488" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#222" font-weight="normal" text-anchor="start">Microsoft Authenticator (second factor)</text>
+<polyline points="1440,502 1440,518" fill="none" stroke="#1E6BB8" stroke-width="2.5" marker-end="url(#ah-1E6BB8)"/>
+<rect x="1130.0" y="518" width="620" height="62" rx="12" fill="#EEF5FC" stroke="#1E6BB8" stroke-width="2"/>
+<text x="1146.0" y="544" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#124E8A" font-weight="bold" text-anchor="start">5. Conditional Access check</text>
+<text x="1146.0" y="566" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#222" font-weight="normal" text-anchor="start">user / device / location / risk (P1/P2)</text>
+<polyline points="1440,580 1440,596" fill="none" stroke="#1E6BB8" stroke-width="2.5" marker-end="url(#ah-1E6BB8)"/>
+<rect x="1130.0" y="596" width="620" height="62" rx="12" fill="#EEF5FC" stroke="#1E6BB8" stroke-width="2"/>
+<text x="1146.0" y="622" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#124E8A" font-weight="bold" text-anchor="start">6. Token issued</text>
+<text x="1146.0" y="644" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#222" font-weight="normal" text-anchor="start">SAML assertion or OAuth/OIDC token, time-limited</text>
+<polyline points="1440,658 1440,674" fill="none" stroke="#1E6BB8" stroke-width="2.5" marker-end="url(#ah-1E6BB8)"/>
+<rect x="1130.0" y="674" width="620" height="62" rx="12" fill="#EEF5FC" stroke="#1E6BB8" stroke-width="2"/>
+<text x="1146.0" y="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#124E8A" font-weight="bold" text-anchor="start">7. App validates token</text>
+<text x="1146.0" y="722" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" fill="#222" font-weight="normal" text-anchor="start">role / group claims → access granted</text>
+<rect x="70" y="850" width="1860" height="150" rx="14" fill="#F2F5F9" stroke="#1F3A5F" stroke-width="2"/>
+<text x="1000" y="882" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" font-weight="bold" text-anchor="middle">Same idea, different technology</text>
+<text x="150" y="912" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Authority:  Kerberos KDC (on hvmc-dc01)          ≈   Microsoft Entra ID tenant</text>
+<text x="150" y="934" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Proof:  encrypted pre-auth timestamp (+ password)   ≈   password + MFA + Conditional Access</text>
+<text x="150" y="956" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Credential issued:  Kerberos ticket (TGT / service)   ≈   SAML assertion / OAuth token</text>
+<text x="150" y="978" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Reach:  host-only lab, no internet route             vs   internet-facing, policy-controlled</text>
+<text x="70" y="1055" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#5B6573" font-weight="normal" text-anchor="start" font-style="italic">Sources: network_security_1 evidence (06_kerberos_capture: AS-REQ → KRB-ERROR → AS-REQ → AS-REP for sarah.chen@HVMC.LAN); semester_3 Entra steps 03/06/10 and cloud_security_1 IAM Implementation.</text>
+</svg>

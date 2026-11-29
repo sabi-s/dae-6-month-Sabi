@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2120" height="1180" viewBox="0 0 2120 1180">
+<defs><marker id="ah-5B6573" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6573"/></marker><marker id="ahs-5B6573" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6573"/></marker><marker id="ah-2E7D4F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D4F"/></marker><marker id="ahs-2E7D4F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D4F"/></marker><marker id="ah-1E6BB8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E6BB8"/></marker><marker id="ahs-1E6BB8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E6BB8"/></marker><marker id="ah-6B4FBB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6B4FBB"/></marker><marker id="ahs-6B4FBB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6B4FBB"/></marker><marker id="ah-B7791F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B7791F"/></marker><marker id="ahs-B7791F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B7791F"/></marker><marker id="ah-B83B3B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B83B3B"/></marker><marker id="ahs-B83B3B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B83B3B"/></marker><marker id="ah-1F3A5F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F3A5F"/></marker><marker id="ahs-1F3A5F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F3A5F"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="1060" y="56" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="33" fill="#1F3A5F" font-weight="bold" text-anchor="middle">AccessGuard Health — Monitoring &amp; Incident Response (hybrid)</text>
+<text x="1060" y="94" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" fill="#5B6573" font-weight="normal" text-anchor="middle">Log sources → collection &amp; detection → response, across the on-premises lab and the Microsoft cloud</text>
+<text x="300" y="150" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="19" fill="#1F3A5F" font-weight="bold" text-anchor="middle">1 · Log sources</text>
+<text x="820" y="150" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="19" fill="#1F3A5F" font-weight="bold" text-anchor="middle">2 · Collection &amp; detection</text>
+<text x="1680" y="150" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="19" fill="#1F3A5F" font-weight="bold" text-anchor="middle">3 · Incident response</text>
+<rect x="60" y="180" width="480" height="215" rx="12" fill="#EEF7F1" stroke="#2E7D4F" stroke-width="2"/>
+<text x="78" y="212" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" fill="#1E5E3A" font-weight="bold" text-anchor="start">On-premises (hvmc-dc01)</text>
+<text x="78" y="237" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">sshd journal (auth failures)</text>
+<text x="78" y="258" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">UFW firewall logs</text>
+<text x="78" y="279" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">fail2ban sshd jail</text>
+<text x="78" y="300" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Samba authentication log</text>
+<rect x="60" y="415" width="480" height="235" rx="12" fill="#EEF5FC" stroke="#1E6BB8" stroke-width="2"/>
+<text x="78" y="447" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" fill="#124E8A" font-weight="bold" text-anchor="start">Microsoft cloud</text>
+<text x="78" y="472" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Entra ID sign-in logs</text>
+<text x="78" y="493" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Entra ID audit logs</text>
+<text x="78" y="514" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Azure Activity log</text>
+<text x="78" y="535" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">NSG flow logs</text>
+<text x="78" y="556" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="15" fill="#222" font-weight="normal" text-anchor="start">Microsoft Defender signals</text>
+<rect x="600" y="180" width="450" height="215" rx="12" fill="#EEF7F1" stroke="#2E7D4F" stroke-width="2"/>
+<text x="618" y="212" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" fill="#1E5E3A" font-weight="bold" text-anchor="start">Host-based (on-prem)</text>
+<text x="618" y="237" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#1E5E3A" font-weight="bold" text-anchor="start">fail2ban</text>
+<text x="618" y="257" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#222" font-weight="normal" text-anchor="start">reads the SSH journal, matches</text>
+<text x="618" y="277" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#222" font-weight="normal" text-anchor="start">repeated failures (detection)</text>
+<text x="618" y="297" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#222" font-weight="normal" text-anchor="start">then bans the source with nftables</text>
+<text x="618" y="317" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#222" font-weight="normal" text-anchor="start">(prevention) — IDS + IPS in one</text>
+<rect x="600" y="415" width="450" height="235" rx="12" fill="#EEF5FC" stroke="#1E6BB8" stroke-width="2"/>
+<text x="618" y="447" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" fill="#124E8A" font-weight="bold" text-anchor="start">Cloud SIEM (Azure)</text>
+<text x="618" y="472" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#124E8A" font-weight="bold" text-anchor="start">Log Analytics workspace</text>
+<text x="618" y="492" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#222" font-weight="normal" text-anchor="start">   central log collection</text>
+<text x="618" y="512" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#124E8A" font-weight="bold" text-anchor="start">Microsoft Sentinel</text>
+<text x="618" y="532" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#222" font-weight="normal" text-anchor="start">   analytics rules → 16 incidents</text>
+<text x="618" y="552" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#124E8A" font-weight="bold" text-anchor="start">Defender for Cloud</text>
+<text x="618" y="572" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#222" font-weight="normal" text-anchor="start">   posture + recommendations</text>
+<polyline points="540,287 600,287" fill="none" stroke="#2E7D4F" stroke-width="2.5" marker-end="url(#ah-2E7D4F)"/>
+<polyline points="540,520 600,520" fill="none" stroke="#1E6BB8" stroke-width="2.5" marker-end="url(#ah-1E6BB8)"/>
+<rect x="1360" y="180" width="640" height="92" rx="12" fill="#F2F5F9" stroke="#1F3A5F" stroke-width="2"/>
+<text x="1378" y="214" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" fill="#1F3A5F" font-weight="bold" text-anchor="start">1. Detect</text>
+<text x="1378" y="242" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#222" font-weight="normal" text-anchor="start">fail2ban ban raised / Sentinel analytics rule fires; alert prioritised</text>
+<polyline points="1680.0,272 1680.0,292" fill="none" stroke="#1F3A5F" stroke-width="2.5" marker-end="url(#ah-1F3A5F)"/>
+<rect x="1360" y="292" width="640" height="92" rx="12" fill="#F2F5F9" stroke="#1F3A5F" stroke-width="2"/>
+<text x="1378" y="326" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" fill="#1F3A5F" font-weight="bold" text-anchor="start">2. Contain</text>
+<text x="1378" y="354" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#222" font-weight="normal" text-anchor="start">block the source IP (fail2ban nftables); UFW already limits SSH to the lab subnet</text>
+<polyline points="1680.0,384 1680.0,404" fill="none" stroke="#1F3A5F" stroke-width="2.5" marker-end="url(#ah-1F3A5F)"/>
+<rect x="1360" y="404" width="640" height="92" rx="12" fill="#F2F5F9" stroke="#1F3A5F" stroke-width="2"/>
+<text x="1378" y="438" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" fill="#1F3A5F" font-weight="bold" text-anchor="start">3. Eradicate</text>
+<text x="1378" y="466" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#222" font-weight="normal" text-anchor="start">confirm no successful login in the window; account does not exist / is disabled</text>
+<polyline points="1680.0,496 1680.0,516" fill="none" stroke="#1F3A5F" stroke-width="2.5" marker-end="url(#ah-1F3A5F)"/>
+<rect x="1360" y="516" width="640" height="92" rx="12" fill="#F2F5F9" stroke="#1F3A5F" stroke-width="2"/>
+<text x="1378" y="550" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" fill="#1F3A5F" font-weight="bold" text-anchor="start">4. Recover</text>
+<text x="1378" y="578" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#222" font-weight="normal" text-anchor="start">lift the temporary ban after bantime; restore normal access</text>
+<polyline points="1680.0,608 1680.0,628" fill="none" stroke="#1F3A5F" stroke-width="2.5" marker-end="url(#ah-1F3A5F)"/>
+<rect x="1360" y="628" width="640" height="92" rx="12" fill="#F2F5F9" stroke="#1F3A5F" stroke-width="2"/>
+<text x="1378" y="662" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="17" fill="#1F3A5F" font-weight="bold" text-anchor="start">5. Lessons learned</text>
+<text x="1378" y="690" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" fill="#222" font-weight="normal" text-anchor="start">prefer key-based SSH; repeated DC failures = HIGH priority; keep time-boxed blocking</text>
+<polyline points="1050,300 1200,300 1200,226 1356,226" fill="none" stroke="#2E7D4F" stroke-width="2.5" marker-end="url(#ah-2E7D4F)"/>
+<polyline points="1050,520 1232,520 1232,252 1356,252" fill="none" stroke="#1E6BB8" stroke-width="2.5" marker-end="url(#ah-1E6BB8)"/>
+<rect x="60" y="700" width="990" height="230" rx="14" fill="#FDEEEE" stroke="#B83B3B" stroke-width="2"/>
+<text x="84" y="736" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" fill="#8A2323" font-weight="bold" text-anchor="start">Worked example — real controlled SSH brute-force test</text>
+<text x="84" y="772" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" fill="#222" font-weight="normal" text-anchor="start">Source: hvmc-client01 (192.168.56.11) → target hvmc-dc01, user 'itbadlogin' (does not exist).</text>
+<text x="84" y="801" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" fill="#222" font-weight="normal" text-anchor="start">Detect: four failed logins within four seconds; fail2ban matched each one.</text>
+<text x="84" y="830" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" fill="#222" font-weight="normal" text-anchor="start">Contain: fail2ban banned 192.168.56.11 one second after the last failure (nftables).</text>
+<text x="84" y="859" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" fill="#222" font-weight="normal" text-anchor="start">Eradicate / verify: no 'Accepted' login in the window — no compromise.</text>
+<text x="84" y="888" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" fill="#222" font-weight="normal" text-anchor="start">Evidence: 07_ssh_auth_failures, 03_fail2ban_log, 07_fail2ban_ban, 07_no_accepted_logins.</text>
+<text x="60" y="1000" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#5B6573" font-weight="normal" text-anchor="start" font-style="italic">On-prem detection and response are host-based (fail2ban + UFW on the DC); the cloud side adds a SIEM (Log Analytics + Sentinel) and Defender for the Entra/Azure estate.</text>
+<text x="60" y="1150" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" fill="#5B6573" font-weight="normal" text-anchor="start" font-style="italic">Sources: network_security_1 evidence and incident report (criteria 6–7); read-only Azure checks (Log Analytics, Sentinel 16 incidents, Defender).</text>
+</svg>

@@ -33,3 +33,12 @@ network (VNet tiers, NSGs, Bastion), protected storage, least-privilege custom r
 (Log Analytics, alerts, Defender, Sentinel), identity (RBAC groups, hospital apps, JML automation), break-glass accounts,
 Conditional Access and Azure Key Vault. Built from portal screenshots; tenant and subscription IDs, object IDs and email
 addresses are blurred.
+
+## Evidence video: all Azure and Entra ID screenshots
+
+[HVMC_Azure_Evidence_Screenshots.mp4](./HVMC_Azure_Evidence_Screenshots.mp4) — 16½ minutes, 228 real portal and CLI screenshots
+in date order (22 Sep – 19 Nov 2026), grouped into 21 dated chapters: protected storage, users and MFA, custom role, access tests,
+VNet, load balancer and NSGs, Bastion, enterprise apps, the security operations lab (logging, alerts, Defender, Sentinel,
+incident response), break-glass and tenant hardening, lifecycle automation, MFA support ticket, Key Vault and the reader test,
+Entra ID P2 trial and licences, and Conditional Access. No narration — pause on any screenshot. Tenant and subscription IDs,
+object IDs and email addresses are blurred.

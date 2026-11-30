@@ -25,3 +25,11 @@ Start with the [main report](./02_Entra_ID_Hands_On_Operations/HVMC_IAM_Hands_On
 
 Moving the lab's secrets out of scripts into Azure Key Vault, with role-based access and least-privilege tests.
 See [03_Azure_Key_Vault](./03_Azure_Key_Vault/README.md).
+
+## Project walkthrough video
+
+[HVMC_Azure_Project_MVP.mp4](./HVMC_Azure_Project_MVP.mp4) — a narrated 5-minute walkthrough of the Azure and Entra ID work, from start to finish:
+network (VNet tiers, NSGs, Bastion), protected storage, least-privilege custom role, monitoring and incident response
+(Log Analytics, alerts, Defender, Sentinel), identity (RBAC groups, hospital apps, JML automation), break-glass accounts,
+Conditional Access and Azure Key Vault. Built from portal screenshots; tenant and subscription IDs, object IDs and email
+addresses are blurred.

@@ -13,7 +13,7 @@ It contains my initial plan, daily progress log, and supporting evidence (e.g. t
 
 [PLAN.md](./PLAN.md) – My initial plan with chosen technology, rationale, and integration tasks.
 
-Other files in this folder: [NOTES.md](./NOTES.md) (observability: health check, tests, logging) · [TUTORIAL.md](./TUTORIAL.md) (mini-tutorial) · [REFLECTION.md](./REFLECTION.md) (what I learned) · [mock_interview.md](./mock_interview.md) (interview prep) · [HASHICORP_VAULT_NEXT_PHASE.md](./HASHICORP_VAULT_NEXT_PHASE.md) (next phase) · [proof/](./proof/) (reports) · [scripts/](./scripts/)
+Other files in this folder: [NOTES.md](./NOTES.md) (observability: health check, tests, logging) · [TUTORIAL.md](./TUTORIAL.md) (mini-tutorial) · [REFLECTION.md](./REFLECTION.md) (what I learned) · [mock_interview.md](./mock_interview.md) (interview prep) · [HASHICORP_VAULT_NEXT_PHASE.md](./HASHICORP_VAULT_NEXT_PHASE.md) (next phase) · [proof/](./proof/) (reports) · [scripts/](./scripts/) · [Issues_Open_Source_Contribution_Sabitha/](./Issues_Open_Source_Contribution_Sabitha/) (open-source contribution: finding and scoping issues)
 
 ---
 

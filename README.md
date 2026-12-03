@@ -21,7 +21,7 @@ MFA support, non-human identities and secrets management with Azure Key Vault.
 | [semester_3](./semester_3/) | **AccessGuard Health** — weekly deliverables, Entra ID hands-on operations, Azure Key Vault |
 | [semester_4](./semester_4/) | Status updates (Week 6, monthly Weeks 5–8) |
 | [semester_5](./semester_5/) | Field Day presentation, Azure project walkthrough, Week 9 status update |
-| [final_presentation](./final_presentation/) | **DAE final presentation (Dec 2026):** "From Web Developer to IAM Analyst" — my 12-week AccessGuard Health journey (PowerPoint, 9 slides) |
+| [final_presentation](./final_presentation/) | **DAE final presentation (Dec 2026):** "My Cybersecurity Journey: From Web Developer to IAM Analyst" — six months at DAE, from Python projects to the AccessGuard Health capstone (PowerPoint, 16 slides) |
 | [architecture](./architecture/) | AccessGuard Health hybrid IAM architecture (Samba AD + Entra ID / Azure) and joiner / mover / leaver workflow diagrams |
 | [learning](./learning/) | Self-learning plan and log: Azure Key Vault (latest work on branch `feature/azure-key-vault-setup`) |
 

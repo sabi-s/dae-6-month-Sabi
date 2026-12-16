@@ -1,0 +1,74 @@
+{
+  "conditions": {
+    "applications": {
+      "applicationFilter": null,
+      "excludeApplications": [],
+      "includeApplications": [
+        "All"
+      ],
+      "includeAuthenticationContextClassReferences": [],
+      "includeUserActions": []
+    },
+    "authenticationFlows": null,
+    "clientAppTypes": [
+      "all"
+    ],
+    "clientApplications": null,
+    "devices": null,
+    "insiderRiskLevels": null,
+    "locations": null,
+    "platforms": null,
+    "servicePrincipalRiskLevels": [],
+    "signInRiskLevels": [],
+    "userRiskLevels": [],
+    "users": {
+      "excludeGroups": [
+        "a6c30d32-fd0b-4475-8aa4-134f36fa53fb"
+      ],
+      "excludeGuestsOrExternalUsers": null,
+      "excludeRoles": [],
+      "excludeUsers": [],
+      "includeGroups": [
+        "f92a1335-7c94-4979-aad5-784c963a3bf6",
+        "7d8fa371-cc8d-48d8-a825-d5db71a6a255"
+      ],
+      "includeGuestsOrExternalUsers": null,
+      "includeRoles": [],
+      "includeUsers": []
+    }
+  },
+  "createdDateTime": "2026-12-15T04:59:37.5993364Z",
+  "deletedDateTime": null,
+  "displayName": "CA008-Contractors-AllApps-MFAEverySession",
+  "grantControls": {
+    "authenticationStrength": null,
+    "authenticationStrength@odata.context": "https://graph.microsoft.com/v1.0/$metadata#identity/conditionalAccess/policies('da928318-a6f5-4451-a7d9-5ee9dbae08be')/grantControls/authenticationStrength/$entity",
+    "builtInControls": [
+      "mfa"
+    ],
+    "customAuthenticationFactors": [],
+    "operator": "OR",
+    "termsOfUse": []
+  },
+  "id": "da928318-a6f5-4451-a7d9-5ee9dbae08be",
+  "modifiedDateTime": "2026-12-15T05:10:45.7930769Z",
+  "sessionControls": {
+    "applicationEnforcedRestrictions": null,
+    "cloudAppSecurity": null,
+    "disableResilienceDefaults": null,
+    "persistentBrowser": {
+      "isEnabled": true,
+      "mode": "never"
+    },
+    "secureSignInSession": null,
+    "signInFrequency": {
+      "authenticationType": "primaryAndSecondaryAuthentication",
+      "frequencyInterval": "everyTime",
+      "isEnabled": true,
+      "type": null,
+      "value": null
+    }
+  },
+  "state": "enabledForReportingButNotEnforced",
+  "templateId": null
+}

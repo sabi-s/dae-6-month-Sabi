@@ -23,6 +23,7 @@ Hands-on IAM work for AccessGuard Health in a Microsoft Entra ID tenant (Entra I
 | 09 | [step09_credential_cleanup](./step09_credential_cleanup/) | Credential clean-up: reset of the lab accounts' initial passwords | HVMC-IAM-CHG-109 |
 | 10 | [step10_mfa_support](./step10_mfa_support/) | MFA support for a lost phone, done by a least-privileged help-desk account | IAM-0004 |
 | 11 | [step11_identity_resilience](./step11_identity_resilience/) | Identity resilience: break-glass accounts and exclusion group, consent controls and app-permission audit, compromised-account drill, Maester posture report with two fixes | Phases 1, 3, 6 |
+| 12 | [step12_pim](./step12_pim/) | Privileged Identity Management: Grace Nguyen made Eligible (not Active) for Security Reader; role settings reviewed (8 h activation, justification, no MFA/approval) and Global Admin standing access assessed, with findings ([15 Dec record](./step12_pim/AccessGuard_Health_PIM_Just_in_Time_Access_2026-12-15.pdf)) | Lab record |
 
 ## Notes
 
